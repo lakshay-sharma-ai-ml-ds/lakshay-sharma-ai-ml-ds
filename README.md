@@ -12,7 +12,7 @@
 
 <br>
 
-<a href="https://lakshay-portfolio-682a5.web.app/">
+<a href="https://portfolio-ivory-nine-80.vercel.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 

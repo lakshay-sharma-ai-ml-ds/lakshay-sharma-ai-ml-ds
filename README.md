@@ -51,7 +51,7 @@ Focused on building deployable AI products while conducting research in next-gen
 
 ## Experience
 
-### ML Engineer Intern — Iris Aerial Innovations
+### ML Engineer Intern : Iris Aerial Innovations
 
 **Jun 2026 – Sep 2026**
 
@@ -63,7 +63,7 @@ Focused on building deployable AI products while conducting research in next-gen
 
 ---
 
-### AI Research Intern — Prof. Ganesh Bagler Lab, IIIT Delhi
+### AI Research Intern : Prof. Ganesh Bagler Lab, IIIT Delhi
 
 **May 2026 – Jul 2026**
 

@@ -40,7 +40,7 @@
 
 AI Researcher and Machine Learning Engineer pursuing:
 
-* **B.Tech (Computer Science & Biosciences)** @ IIIT Delhi
+* **B.Tech (Computer Science)** @ IIIT Delhi
 * **BS Data Science & Applications** @ IIT Madras
 
 Interested in **Machine Learning**, **Deep Learning**, **Large Language Models**, **Agentic AI**, **Multimodal Learning**, and **Intelligent Systems**.
@@ -125,16 +125,38 @@ Machine Learning • Deep Learning • Computer Vision • NLP • LLMs • Agen
 ## Featured Projects
 
 <details>
-<summary><b>Flagship Project I (Coming Soon)</b></summary>
+<summary><b>ReasonRoute — Adaptive LLM Compute Router</b></summary>
 
-Next-generation AI system currently under development.
+Adaptive routing system that selects reasoning strategies based on query difficulty and cost constraints.
+
+* Benchmarked across **64 queries and 8 benchmark sources**
+* Evaluated **7 reasoning strategies** using deterministic, reproducible experiments
+* Compared logistic regression, XGBoost, MLP, heuristic, random, fixed-strategy, and oracle baselines
+* Optimized routing using **cost-sensitive objectives and Pareto frontier analysis**
+* Evaluated accuracy, cost per correct answer, latency, calibration, and regret
+* Includes reproducible evaluation pipelines, unit tests, and deterministic mock mode
+
+`LLMs` `Model Routing` `PyTorch` `XGBoost` `Evaluation` `AI Systems`
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/lakshay-sharma-ai-ml-ds/ReasonRoute)
 
 </details>
 
 <details>
-<summary><b>Flagship Project II (Coming Soon)</b></summary>
+<summary><b>InferMesh — Distributed AI Inference Framework</b></summary>
 
-Advanced research-driven AI product currently under development.
+Distributed LLM inference framework designed for GPU-backed multi-node environments.
+
+* Designed distributed inference across heterogeneous GPU nodes
+* Implemented dynamic batching and GPU-aware workload scheduling
+* Built containerized services using **Docker and Kubernetes**
+* Integrated distributed GPU communication using **NCCL**
+* Achieved **25% throughput improvement** and **18% higher GPU utilization**
+* Includes automated testing and CI/CD workflows for reproducible system evaluation
+
+`Distributed Systems` `GPU Computing` `Kubernetes` `Docker` `NCCL` `LLM Inference`
+
+[![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/lakshay-sharma-ai-ml-ds/InferMesh)
 
 </details>
 
@@ -142,7 +164,13 @@ Advanced research-driven AI product currently under development.
 
 ## Publications
 
-Coming Soon
+### Dynamic Computational Topology Networks (DCTN)
+
+**Ongoing Research — IIIT Delhi | 2026**
+
+Research on trainable computational topology for neural architectures, exploring dynamic routing and GPU-efficient execution.
+
+[![Research Paper](https://img.shields.io/badge/Paper-DCTN-8E2DE2?style=for-the-badge)](YOUR_DCTN_PAPER_LINK)
 
 ---
 
@@ -209,34 +237,3 @@ open_to:
   - Research Collaborations
   - AI/ML Opportunities
   - Startup Opportunities
-```
-
----
-
-## Connect
-
-<div align="center">
-
-<a href="mailto:sharmalakshay758@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact_Me-A855F7?style=for-the-badge"/>
-</a>
-
-<a href="https://www.linkedin.com/in/lakshay-s-45270737b/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"/>
-</a>
-
-<a href="https://lakshay-portfolio-682a5.web.app/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-6A11CB?style=for-the-badge"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### Research • Build • Deploy
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:4A00E0,50:8E2DE2,100:A855F7"/>

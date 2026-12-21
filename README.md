@@ -53,7 +53,7 @@ Focused on building deployable AI products while conducting research in next-gen
 
 ### ML Engineer Intern : Iris Aerial Innovations
 
-**Jun 2026 – Sep 2026**
+**Jun 2026 – Dec 2026**
 
 * Developing AI-powered computer vision systems
 * Building scalable ML pipelines

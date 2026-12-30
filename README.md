@@ -97,19 +97,16 @@
 
 ### Featured Projects
 
-<div align="center">
-  <a href="https://github.com/lakshay-sharma-ai-ml-ds/ReasonRoute">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshay-sharma-ai-ml-ds&repo=ReasonRoute&bg_color=FAF8F1&title_color=2F4538&text_color=4A5D4E&icon_color=7FA882&border_color=C9DEC5&border_radius=12" alt="ReasonRoute Repository" />
-  </a>
-  <a href="https://github.com/lakshay-sharma-ai-ml-ds/InferMesh">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=lakshay-sharma-ai-ml-ds&repo=InferMesh&bg_color=FAF8F1&title_color=2F4538&text_color=4A5D4E&icon_color=7FA882&border_color=C9DEC5&border_radius=12" alt="InferMesh Repository" />
-  </a>
-</div>
+| **ReasonRoute** — *Adaptive LLM Compute Router* | **InferMesh** — *Distributed AI Inference Framework* |
+| :--- | :--- |
+| Adaptive routing system selecting reasoning strategies by query difficulty & cost constraints across 64 queries and 7 strategies. | Distributed LLM inference framework for heterogeneous GPU nodes using Docker, Kubernetes, and NCCL (+25% throughput). |
+| `LLMs` `PyTorch` `XGBoost` `Model Routing` | `Distributed Systems` `Kubernetes` `Docker` `NCCL` |
+| <a href="https://github.com/lakshay-sharma-ai-ml-ds/ReasonRoute"><img src="https://img.shields.io/badge/Repository-B6D4B8?style=flat-square&logo=github&logoColor=2F4538" alt="ReasonRoute Repo" /></a> <img src="https://img.shields.io/github/stars/lakshay-sharma-ai-ml-ds/ReasonRoute?style=flat-square&color=B6D4B8&labelColor=F4F1E6" alt="ReasonRoute Stars" /> | <a href="https://github.com/lakshay-sharma-ai-ml-ds/InferMesh"><img src="https://img.shields.io/badge/Repository-B6D4B8?style=flat-square&logo=github&logoColor=2F4538" alt="InferMesh Repo" /></a> <img src="https://img.shields.io/github/stars/lakshay-sharma-ai-ml-ds/InferMesh?style=flat-square&color=B6D4B8&labelColor=F4F1E6" alt="InferMesh Stars" /> |
 
 <br/>
 
 <details>
-<summary><b>ReasonRoute — Adaptive LLM Compute Router</b> &nbsp;<sub>(Click to expand architecture & benchmarks)</sub></summary>
+<summary><b>ReasonRoute — Architecture & Benchmarks</b></summary>
 <br/>
 
 Adaptive routing system that selects reasoning strategies based on query difficulty and cost constraints.
@@ -126,7 +123,7 @@ Adaptive routing system that selects reasoning strategies based on query difficu
 </details>
 
 <details>
-<summary><b>InferMesh — Distributed AI Inference Framework</b> &nbsp;<sub>(Click to expand architecture & benchmarks)</sub></summary>
+<summary><b>InferMesh — Architecture & Benchmarks</b></summary>
 <br/>
 
 Distributed LLM inference framework designed for GPU-backed multi-node environments.
@@ -158,17 +155,13 @@ Distributed LLM inference framework designed for GPU-backed multi-node environme
 
 <div align="center">
 
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=lakshay-sharma-ai-ml-ds&show_icons=true&bg_color=FAF8F1&title_color=2F4538&text_color=4A5D4E&icon_color=7FA882&border_color=C9DEC5&border_radius=12" alt="GitHub Stats" />
+<img src="https://img.shields.io/github/followers/lakshay-sharma-ai-ml-ds?style=for-the-badge&color=B6D4B8&labelColor=F4F1E6" alt="Followers" />
 &nbsp;
-<img height="168" src="https://github-readme-streak-stats.herokuapp.com/?user=lakshay-sharma-ai-ml-ds&background=FAF8F1&border=C9DEC5&stroke=DCE8D9&ring=84A98C&fire=6B9670&currStreakNum=2F4538&sideNums=2F4538&currStreakLabel=4F6F52&sideLabels=4F6F52&dates=6C7D6F&border_radius=12" alt="GitHub Streak" />
+<img src="https://img.shields.io/github/stars/lakshay-sharma-ai-ml-ds?affiliations=OWNER&style=for-the-badge&color=B6D4B8&labelColor=F4F1E6" alt="Total Stars" />
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshay-sharma-ai-ml-ds&layout=compact&bg_color=FAF8F1&title_color=2F4538&text_color=4A5D4E&border_color=C9DEC5&border_radius=12" alt="Top Languages" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=lakshay-sharma-ai-ml-ds&bg_color=FAF8F1&color=4A5D4E&line=84A98C&point=2F4538&area=true&area_color=D5E6D2&title_color=2F4538&custom_title=Contribution%20Activity&radius=12&hide_border=false" alt="Contribution Activity Graph" />
+<img height="175" src="https://streak-stats.demolab.com/?user=lakshay-sharma-ai-ml-ds&background=FAF8F1&border=C9DEC5&stroke=DCE8D9&ring=84A98C&fire=6B9670&currStreakNum=2F4538&sideNums=2F4538&currStreakLabel=4F6F52&sideLabels=4F6F52&dates=6C7D6F&border_radius=12" alt="GitHub Streak" />
 
 </div>
 
